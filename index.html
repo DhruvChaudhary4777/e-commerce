@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaStore</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">NovaStore</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="cart">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Discover Premium Products</h1>
+    <p>Modern shopping experience with elegant design.</p>
+    <button>Shop Now</button>
+</section>
+
+<section class="products" id="products">
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="">
+        <h3>Running Shoes</h3>
+        <p>$89</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="">
+        <h3>Smart Watch</h3>
+        <p>$199</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="">
+        <h3>Headphones</h3>
+        <p>$129</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="">
+        <h3>Smartphone</h3>
+        <p>$799</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+</section>
+
+<section id="about" class="info">
+    <h2>About Us</h2>
+    <p>NovaStore offers quality products with a modern online shopping experience.</p>
+</section>
+
+<section id="contact" class="info">
+    <h2>Contact</h2>
+    <p>Email: support@novastore.com</p>
+</section>
+
+<footer>
+    © 2026 NovaStore. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
